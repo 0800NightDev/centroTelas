@@ -1,0 +1,479 @@
+[
+  {
+    "id": "b398qk7b7",
+    "name": "Seda",
+    "unit": "Metro",
+    "type": "Seda",
+    "price": 3.8,
+    "description": "Existen distintos tipos de seda, con y sin diseño. ",
+    "photo": ""
+  },
+  {
+    "id": "558d35w5s",
+    "name": "Encaje Torchón",
+    "unit": "Metro",
+    "type": "Encaje",
+    "price": 6.4,
+    "description": "Principalmente usado en blusas por ser más marcado y fresco.",
+    "photo": ""
+  },
+  {
+    "id": "xda21sb6p",
+    "name": "Encaje Elástico",
+    "unit": "Metro",
+    "type": "Encaje",
+    "price": 0.8,
+    "description": "Utilizado en la ropa interior y costuras menores.",
+    "photo": ""
+  },
+  {
+    "id": "5ktciuld2",
+    "name": "Encaje Zermat",
+    "unit": "Metro",
+    "type": "Encaje",
+    "price": 6.4,
+    "description": "Agoldonado, común en ropa interior por su comodidad.",
+    "photo": ""
+  },
+  {
+    "id": "2numocyyj",
+    "name": "Yale",
+    "unit": "Metro",
+    "type": "Camisera",
+    "price": 4,
+    "description": "Principalmente utilizado en camisetas o chalecos, tiene un patrón acanalado; bueno para conjuntos semiformales.",
+    "photo": ""
+  },
+  {
+    "id": "5xfh78oz5",
+    "name": "Camisero",
+    "unit": "Metro",
+    "type": "Camisera",
+    "price": 3,
+    "description": "Rígido, utilizado para camisetas de uso puntual.",
+    "photo": ""
+  },
+  {
+    "id": "2r58yho9v",
+    "name": "Algodón Twill Stretch",
+    "unit": "Metro",
+    "type": "Algodón",
+    "price": 5.7,
+    "description": "Utilizado para camisetas por su calidad de tela. Llevado frecuentemente.",
+    "photo": ""
+  },
+  {
+    "id": "0zkwghst8",
+    "name": "Algodón Egipto Pastel",
+    "unit": "Metro",
+    "type": "Algodón",
+    "price": 5.4,
+    "description": "Ideal para camisetas ejecutivas o de uniforme, se caracteriza por su versatilidad de colores, calidad y resistencia. Se lleva en cantidades grandes.",
+    "photo": ""
+  },
+  {
+    "id": "7goar7s0o",
+    "name": "Gold 14",
+    "unit": "Metro",
+    "type": "Jean",
+    "price": 4.5,
+    "description": "",
+    "photo": ""
+  },
+  {
+    "id": "o83rwjr57",
+    "name": "Ono",
+    "unit": "Metro",
+    "type": "Denim Jean",
+    "price": 2.95,
+    "description": "",
+    "photo": ""
+  },
+  {
+    "id": "pvrlm667l",
+    "name": "Galaxy",
+    "unit": "Metro",
+    "type": "Denim Jean",
+    "price": 2.95,
+    "description": "",
+    "photo": ""
+  },
+  {
+    "id": "64ruylw26",
+    "name": "Krak",
+    "unit": "Metro",
+    "type": "Jean",
+    "price": 2.95,
+    "description": "",
+    "photo": ""
+  },
+  {
+    "id": "zoqzuaon4",
+    "name": "Barcelona",
+    "unit": "Metro",
+    "type": "Jean",
+    "price": 3.8,
+    "description": "",
+    "photo": ""
+  },
+  {
+    "id": "k7v1ena1p",
+    "name": "RD 471",
+    "unit": "Metro",
+    "type": "Jean",
+    "price": 2.95,
+    "description": "",
+    "photo": ""
+  },
+  {
+    "id": "7ndula1y2",
+    "name": "Mom",
+    "unit": "Metro",
+    "type": "Jean",
+    "price": 4.5,
+    "description": "",
+    "photo": ""
+  },
+  {
+    "id": "bvriv0elm",
+    "name": "Indigo Blue TWD 13.5",
+    "unit": "Metro",
+    "type": "Jean",
+    "price": 5.3,
+    "description": "",
+    "photo": ""
+  },
+  {
+    "id": "4lo4m7jvy",
+    "name": "Replay",
+    "unit": "Metro",
+    "type": "Denim Jean",
+    "price": 2.95,
+    "description": "",
+    "photo": ""
+  },
+  {
+    "id": "6c92ig7l1",
+    "name": "Paiza",
+    "unit": "Metro",
+    "type": "Denim Jean",
+    "price": 3.8,
+    "description": "",
+    "photo": ""
+  },
+  {
+    "id": "3m673b8ze",
+    "name": "Diesel",
+    "unit": "Metro",
+    "type": "Denim Jean",
+    "price": 5.1,
+    "description": "",
+    "photo": ""
+  },
+  {
+    "id": "s2ywjwg53",
+    "name": "Take",
+    "unit": "Metro",
+    "type": "Jean",
+    "price": 2.95,
+    "description": "",
+    "photo": ""
+  },
+  {
+    "id": "bo5q2grb9",
+    "name": 2099,
+    "unit": "Metro",
+    "type": "Denim Jean",
+    "price": 5,
+    "description": "",
+    "photo": ""
+  },
+  {
+    "id": "jwljahiyk",
+    "name": "Manhattan Black",
+    "unit": "Metro",
+    "type": "Denim Jean",
+    "price": 3,
+    "description": "",
+    "photo": ""
+  },
+  {
+    "id": "wmnoh28lb",
+    "name": 30160,
+    "unit": "Metro",
+    "type": "Denim Jean",
+    "price": 4.5,
+    "description": "",
+    "photo": ""
+  },
+  {
+    "id": "vcyarndg3",
+    "name": "Sang 10.3",
+    "unit": "Metro",
+    "type": "Jean",
+    "price": 4.3,
+    "description": "",
+    "photo": ""
+  },
+  {
+    "id": "9y7m3hg3o",
+    "name": "Seven",
+    "unit": "Metro",
+    "type": "Denim Jean",
+    "price": 4.4,
+    "description": "",
+    "photo": ""
+  },
+  {
+    "id": "57vndj34f",
+    "name": "Hollywood Black",
+    "unit": "Metro",
+    "type": "Denim Jean",
+    "price": 4.5,
+    "description": "",
+    "photo": ""
+  },
+  {
+    "id": "iop2ha449",
+    "name": "Nirvana Black",
+    "unit": "Metro",
+    "type": "Denim Jean",
+    "price": 5.4,
+    "description": "",
+    "photo": ""
+  },
+  {
+    "id": "4vvml7lty",
+    "name": "Goa Black",
+    "unit": "Metro",
+    "type": "Denim Jean",
+    "price": 2.95,
+    "description": "",
+    "photo": ""
+  },
+  {
+    "id": "2ijfhki6n",
+    "name": "Arvind",
+    "unit": "Metro",
+    "type": "Denim Jean",
+    "price": 2.95,
+    "description": "",
+    "photo": ""
+  },
+  {
+    "id": "3hh4ug70f",
+    "name": "Varsovia PPI",
+    "unit": "Metro",
+    "type": "Denim Jean",
+    "price": 3,
+    "description": "",
+    "photo": ""
+  },
+  {
+    "id": "sapifbd19",
+    "name": "Harlem Black",
+    "unit": "Metro",
+    "type": "Denim Jean",
+    "price": 3.8,
+    "description": "",
+    "photo": ""
+  },
+  {
+    "id": "h4fgs863d",
+    "name": "Nirvana",
+    "unit": "Metro",
+    "type": "Denim Jean",
+    "price": 5.4,
+    "description": "",
+    "photo": ""
+  },
+  {
+    "id": "f3eoaamqs",
+    "name": "Dallas",
+    "unit": "Metro",
+    "type": "Jean",
+    "price": 4.6,
+    "description": "",
+    "photo": ""
+  },
+  {
+    "id": "8i8q2velp",
+    "name": "Artex",
+    "unit": "Metro",
+    "type": "Jean",
+    "price": 2.95,
+    "description": "",
+    "photo": ""
+  },
+  {
+    "id": "mwrwzmnqn",
+    "name": "Varsovia",
+    "unit": "Metro",
+    "type": "Denim Jean",
+    "price": 3,
+    "description": "",
+    "photo": ""
+  },
+  {
+    "id": "un7j1q6v3",
+    "name": "Chopra",
+    "unit": "Metro",
+    "type": "Jean",
+    "price": 4.5,
+    "description": "",
+    "photo": ""
+  },
+  {
+    "id": "0p7yke26n",
+    "name": "Manhattan",
+    "unit": "Metro",
+    "type": "Denim Jean",
+    "price": 3,
+    "description": "",
+    "photo": ""
+  },
+  {
+    "id": "jpl2on8mq",
+    "name": "Goa",
+    "unit": "Metro",
+    "type": "Denim Jean",
+    "price": 2.95,
+    "description": "",
+    "photo": ""
+  },
+  {
+    "id": "kjbipeywz",
+    "name": "Acapulco",
+    "unit": "Metro",
+    "type": "Denim Jean",
+    "price": 2.95,
+    "description": "",
+    "photo": ""
+  },
+  {
+    "id": "eh4ungtv4",
+    "name": "Maya",
+    "unit": "Metro",
+    "type": "Denim Jean",
+    "price": 4.5,
+    "description": "",
+    "photo": ""
+  },
+  {
+    "id": "7r9yza7dn",
+    "name": "Black",
+    "unit": "Metro",
+    "type": "Jean",
+    "price": 5.3,
+    "description": "",
+    "photo": ""
+  },
+  {
+    "id": "b83riiw5w",
+    "name": "Comfort",
+    "unit": "Metro",
+    "type": "Jean",
+    "price": 4.7,
+    "description": "",
+    "photo": ""
+  },
+  {
+    "id": "t9evc35dd",
+    "name": "Hollywood",
+    "unit": "Metro",
+    "type": "Denim Jean",
+    "price": 4.5,
+    "description": "",
+    "photo": ""
+  },
+  {
+    "id": "7zz5vh72b",
+    "name": "Diesel Black Black",
+    "unit": "Metro",
+    "type": "Denim Jean",
+    "price": 5.1,
+    "description": "",
+    "photo": ""
+  },
+  {
+    "id": "64vden2kc",
+    "name": "Hollywood Sailor",
+    "unit": "Metro",
+    "type": "Denim Jean",
+    "price": 4.5,
+    "description": "",
+    "photo": ""
+  },
+  {
+    "id": "r9vash6oc",
+    "name": "Jupiter",
+    "unit": "Metro",
+    "type": "Denim Jean",
+    "price": 2.95,
+    "description": "",
+    "photo": ""
+  },
+  {
+    "id": "j54me8cug",
+    "name": "Agujas Delgadas",
+    "unit": "Caja",
+    "type": "Agujas",
+    "price": 2,
+    "description": "Usualmente compradas para puntadas delicadas a mano.",
+    "photo": ""
+  },
+  {
+    "id": "tr4n7xmqk",
+    "name": "Agujas Gruesas",
+    "unit": "Caja",
+    "type": "Agujas",
+    "price": 4,
+    "description": "Para coser telas gruesas a mano.",
+    "photo": ""
+  },
+  {
+    "id": "78pn67p2n",
+    "name": "Alfileres",
+    "unit": "Caja",
+    "type": "Alfileres",
+    "price": 2.5,
+    "description": "Usados comunmente para unir las piezas de la costura.",
+    "photo": ""
+  },
+  {
+    "id": "9uaht1s25",
+    "name": "Hilo de Coser para Máquina",
+    "unit": "Kg",
+    "type": "Hilo",
+    "price": 5.3,
+    "description": "Hasta 2500 yardas de hilo, de diferentes dimiensiones y tamaños.",
+    "photo": ""
+  },
+  {
+    "id": "gptvifpfi",
+    "name": "Hilo de Coser Pequeño para Máquina",
+    "unit": "Rollo",
+    "type": "Hilo",
+    "price": 0.4,
+    "description": "Comprado por accesibilidad o para costuras menores.",
+    "photo": ""
+  },
+  {
+    "id": "g5xzw9c6k",
+    "name": "Hilo para Tejer",
+    "unit": "Rollo",
+    "type": "Hilo",
+    "price": 3,
+    "description": "Muy utilizado en prendas tejidas.",
+    "photo": ""
+  },
+  {
+    "id": "ktpmdy3ok",
+    "name": "Cierres Decorativos",
+    "unit": "Unidad",
+    "type": "Cierre",
+    "price": 1.65,
+    "description": "Se lleva principalmente para terminar pantalones, suéteres o diversas costuras.",
+    "photo": ""
+  }
+]
