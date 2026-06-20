@@ -53,7 +53,7 @@ export default async function ProductDetailPage({ params }: { params: Promise<{ 
         <div className="rounded-3xl overflow-hidden bg-gray-100 dark:bg-[#111] aspect-[4/5] relative">
           <img 
             src={imageUrl}
-            alt={product.name}
+            alt={String(product.name)}
             className="w-full h-full object-cover"
           />
           <div className="absolute top-4 left-4 bg-white/80 dark:bg-black/80 backdrop-blur-md px-3 py-1.5 rounded-lg text-sm font-semibold uppercase tracking-wider">
