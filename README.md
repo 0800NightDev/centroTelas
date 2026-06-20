@@ -1,36 +1,36 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Centro de Telas - Proyecto Web
 
-## Getting Started
+Bienvenido al repositorio del proyecto web de **Centro de Telas**.
 
-First, run the development server:
+## Requisitos Previos
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+No es necesario tener Node.js instalado globalmente en tu máquina. El proyecto incluye un entorno portátil de Node.js (`node-env`) configurado específicamente para asegurar que todo el equipo use la misma versión y no haya problemas de compatibilidad.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Cómo ejecutar el proyecto (Para el equipo)
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Para iniciar el servidor de desarrollo y trabajar en el proyecto, simplemente utiliza el script `iniciar.sh`.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+### Pasos:
 
-## Learn More
+1. **Abre tu terminal** y navega hasta la carpeta raíz del proyecto.
+2. **Dale permisos de ejecución al script** (solo es necesario la primera vez que clonas el repositorio):
+   ```bash
+   chmod +x iniciar.sh
+   ```
+3. **Ejecuta el script**:
+   ```bash
+   ./iniciar.sh
+   ```
 
-To learn more about Next.js, take a look at the following resources:
+Este script se encargará automáticamente de:
+- Configurar la ruta para utilizar el Node.js portátil incluido en el proyecto.
+- Instalar cualquier dependencia faltante de forma automática (`npm install`).
+- Iniciar el servidor local de desarrollo (`npm run dev`).
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Una vez que el servidor arranque, abre [http://localhost:3000](http://localhost:3000) en tu navegador para ver la página en vivo. La página se actualizará automáticamente a medida que guardes cambios en los archivos.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Estructura de desarrollo
+- `src/app/`: Contiene las páginas y rutas principales del sitio.
+- `src/components/`: Componentes reutilizables de React.
+- `src/context/`: Contextos globales (ej. Carrito de compras).
+- `Productos/` y `scripts/`: Archivos para el procesamiento de la lista de productos en Excel y su conversión a datos para la web.

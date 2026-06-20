@@ -6,7 +6,7 @@
     "type": "Seda",
     "price": 3.8,
     "description": "Existen distintos tipos de seda, con y sin diseño. ",
-    "photo": ""
+    "photo": "/images/products/seda.jpg"
   },
   {
     "id": "558d35w5s",
@@ -15,7 +15,7 @@
     "type": "Encaje",
     "price": 6.4,
     "description": "Principalmente usado en blusas por ser más marcado y fresco.",
-    "photo": ""
+    "photo": "/images/products/encaje torchon.jpg"
   },
   {
     "id": "xda21sb6p",
@@ -24,7 +24,7 @@
     "type": "Encaje",
     "price": 0.8,
     "description": "Utilizado en la ropa interior y costuras menores.",
-    "photo": ""
+    "photo": "/images/products/encaje elastico.jpg"
   },
   {
     "id": "5ktciuld2",
@@ -33,7 +33,7 @@
     "type": "Encaje",
     "price": 6.4,
     "description": "Agoldonado, común en ropa interior por su comodidad.",
-    "photo": ""
+    "photo": "/images/products/encaje zermat.jpg"
   },
   {
     "id": "2numocyyj",
@@ -42,7 +42,7 @@
     "type": "Camisera",
     "price": 4,
     "description": "Principalmente utilizado en camisetas o chalecos, tiene un patrón acanalado; bueno para conjuntos semiformales.",
-    "photo": ""
+    "photo": "/images/products/yale.jpg"
   },
   {
     "id": "5xfh78oz5",
@@ -51,7 +51,7 @@
     "type": "Camisera",
     "price": 3,
     "description": "Rígido, utilizado para camisetas de uso puntual.",
-    "photo": ""
+    "photo": "/images/products/camisera.jpg"
   },
   {
     "id": "2r58yho9v",
@@ -60,7 +60,7 @@
     "type": "Algodón",
     "price": 5.7,
     "description": "Utilizado para camisetas por su calidad de tela. Llevado frecuentemente.",
-    "photo": ""
+    "photo": "/images/products/algodon twill stretch.jpg"
   },
   {
     "id": "0zkwghst8",
@@ -69,7 +69,7 @@
     "type": "Algodón",
     "price": 5.4,
     "description": "Ideal para camisetas ejecutivas o de uniforme, se caracteriza por su versatilidad de colores, calidad y resistencia. Se lleva en cantidades grandes.",
-    "photo": ""
+    "photo": "/images/products/algodon egipto pastel.jpg"
   },
   {
     "id": "7goar7s0o",
@@ -78,7 +78,7 @@
     "type": "Jean",
     "price": 4.5,
     "description": "",
-    "photo": ""
+    "photo": "/images/products/Jean_g_14.jpg"
   },
   {
     "id": "o83rwjr57",
@@ -87,7 +87,7 @@
     "type": "Denim Jean",
     "price": 2.95,
     "description": "",
-    "photo": ""
+    "photo": "/images/products/denim jean ono.jpg"
   },
   {
     "id": "pvrlm667l",
@@ -96,7 +96,7 @@
     "type": "Denim Jean",
     "price": 2.95,
     "description": "",
-    "photo": ""
+    "photo": "/images/products/denim jean galaxy.jpg"
   },
   {
     "id": "64ruylw26",
@@ -105,7 +105,7 @@
     "type": "Jean",
     "price": 2.95,
     "description": "",
-    "photo": ""
+    "photo": "/images/products/jean krak.jpg"
   },
   {
     "id": "zoqzuaon4",
@@ -114,7 +114,7 @@
     "type": "Jean",
     "price": 3.8,
     "description": "",
-    "photo": ""
+    "photo": "/images/products/jean barcelona.jpg"
   },
   {
     "id": "k7v1ena1p",
@@ -123,7 +123,7 @@
     "type": "Jean",
     "price": 2.95,
     "description": "",
-    "photo": ""
+    "photo": "/images/products/jean rd 471.jpg"
   },
   {
     "id": "7ndula1y2",
@@ -132,7 +132,7 @@
     "type": "Jean",
     "price": 4.5,
     "description": "",
-    "photo": ""
+    "photo": "/images/products/jean mom.jpg"
   },
   {
     "id": "bvriv0elm",
@@ -141,7 +141,7 @@
     "type": "Jean",
     "price": 5.3,
     "description": "",
-    "photo": ""
+    "photo": "/images/products/jean indigo blue.jpg"
   },
   {
     "id": "4lo4m7jvy",
@@ -150,7 +150,7 @@
     "type": "Denim Jean",
     "price": 2.95,
     "description": "",
-    "photo": ""
+    "photo": "/images/products/denim jean replay.jpg"
   },
   {
     "id": "6c92ig7l1",
@@ -159,7 +159,7 @@
     "type": "Denim Jean",
     "price": 3.8,
     "description": "",
-    "photo": ""
+    "photo": "/images/products/denim jean paiza.jpg"
   },
   {
     "id": "3m673b8ze",
@@ -168,7 +168,7 @@
     "type": "Denim Jean",
     "price": 5.1,
     "description": "",
-    "photo": ""
+    "photo": "/images/products/denim jean diesel.jpg"
   },
   {
     "id": "s2ywjwg53",
@@ -177,7 +177,7 @@
     "type": "Jean",
     "price": 2.95,
     "description": "",
-    "photo": ""
+    "photo": "/images/products/jean take.jpg"
   },
   {
     "id": "bo5q2grb9",
@@ -186,7 +186,7 @@
     "type": "Denim Jean",
     "price": 5,
     "description": "",
-    "photo": ""
+    "photo": "/images/products/denim jean 2099.jpg"
   },
   {
     "id": "jwljahiyk",
@@ -195,7 +195,7 @@
     "type": "Denim Jean",
     "price": 3,
     "description": "",
-    "photo": ""
+    "photo": "/images/products/denim jean manhattan black.jpg"
   },
   {
     "id": "wmnoh28lb",
@@ -204,7 +204,7 @@
     "type": "Denim Jean",
     "price": 4.5,
     "description": "",
-    "photo": ""
+    "photo": "/images/products/denim jean 30160.jpg"
   },
   {
     "id": "vcyarndg3",
@@ -213,7 +213,7 @@
     "type": "Jean",
     "price": 4.3,
     "description": "",
-    "photo": ""
+    "photo": "/images/products/tela jean sang.jpg"
   },
   {
     "id": "9y7m3hg3o",
@@ -222,7 +222,7 @@
     "type": "Denim Jean",
     "price": 4.4,
     "description": "",
-    "photo": ""
+    "photo": "/images/products/denim jean seven.jpg"
   },
   {
     "id": "57vndj34f",
@@ -231,7 +231,7 @@
     "type": "Denim Jean",
     "price": 4.5,
     "description": "",
-    "photo": ""
+    "photo": "/images/products/denim jean hollywood black.jpg"
   },
   {
     "id": "iop2ha449",
@@ -240,7 +240,7 @@
     "type": "Denim Jean",
     "price": 5.4,
     "description": "",
-    "photo": ""
+    "photo": "/images/products/denim jean nirvana black.jpg"
   },
   {
     "id": "4vvml7lty",
@@ -249,7 +249,7 @@
     "type": "Denim Jean",
     "price": 2.95,
     "description": "",
-    "photo": ""
+    "photo": "/images/products/goa black.jpg"
   },
   {
     "id": "2ijfhki6n",
@@ -258,7 +258,7 @@
     "type": "Denim Jean",
     "price": 2.95,
     "description": "",
-    "photo": ""
+    "photo": "/images/products/denim jean arvind.jpg"
   },
   {
     "id": "3hh4ug70f",
@@ -267,7 +267,7 @@
     "type": "Denim Jean",
     "price": 3,
     "description": "",
-    "photo": ""
+    "photo": "/images/products/varsovia ppi.jpg"
   },
   {
     "id": "sapifbd19",
@@ -276,7 +276,7 @@
     "type": "Denim Jean",
     "price": 3.8,
     "description": "",
-    "photo": ""
+    "photo": "/images/products/tela_harlem_black_denim.jpg"
   },
   {
     "id": "h4fgs863d",
@@ -285,7 +285,7 @@
     "type": "Denim Jean",
     "price": 5.4,
     "description": "",
-    "photo": ""
+    "photo": "/images/products/tela_nirvana_denim.jpg"
   },
   {
     "id": "f3eoaamqs",
@@ -294,7 +294,7 @@
     "type": "Jean",
     "price": 4.6,
     "description": "",
-    "photo": ""
+    "photo": "/images/products/tela_dallas_jean.jpg"
   },
   {
     "id": "8i8q2velp",
@@ -303,7 +303,7 @@
     "type": "Jean",
     "price": 2.95,
     "description": "",
-    "photo": ""
+    "photo": "/images/products/tela_artex_jean.jpg"
   },
   {
     "id": "mwrwzmnqn",
@@ -312,7 +312,7 @@
     "type": "Denim Jean",
     "price": 3,
     "description": "",
-    "photo": ""
+    "photo": "/images/products/tela_varsovia_denim.jpg"
   },
   {
     "id": "un7j1q6v3",
@@ -321,7 +321,7 @@
     "type": "Jean",
     "price": 4.5,
     "description": "",
-    "photo": ""
+    "photo": "/images/products/tela_chopra_jean.jpg"
   },
   {
     "id": "0p7yke26n",
@@ -330,7 +330,7 @@
     "type": "Denim Jean",
     "price": 3,
     "description": "",
-    "photo": ""
+    "photo": "/images/products/Denim_jean_manhattan_tela.jpg"
   },
   {
     "id": "jpl2on8mq",
@@ -339,7 +339,7 @@
     "type": "Denim Jean",
     "price": 2.95,
     "description": "",
-    "photo": ""
+    "photo": "/images/products/Denim_jean_goa.jpg"
   },
   {
     "id": "kjbipeywz",
@@ -348,7 +348,7 @@
     "type": "Denim Jean",
     "price": 2.95,
     "description": "",
-    "photo": ""
+    "photo": "/images/products/Denim_jean_acapulco_tela.jpg"
   },
   {
     "id": "eh4ungtv4",
@@ -357,7 +357,7 @@
     "type": "Denim Jean",
     "price": 4.5,
     "description": "",
-    "photo": ""
+    "photo": "/images/products/maya.png"
   },
   {
     "id": "7r9yza7dn",
@@ -366,7 +366,7 @@
     "type": "Jean",
     "price": 5.3,
     "description": "",
-    "photo": ""
+    "photo": "/images/products/Denim_jean_black_fabric.jpg"
   },
   {
     "id": "b83riiw5w",
@@ -375,7 +375,7 @@
     "type": "Jean",
     "price": 4.7,
     "description": "",
-    "photo": ""
+    "photo": "/images/products/Denim_jean_comfort_fabric.jpg"
   },
   {
     "id": "t9evc35dd",
@@ -384,7 +384,7 @@
     "type": "Denim Jean",
     "price": 4.5,
     "description": "",
-    "photo": ""
+    "photo": "/images/products/tela_hollywood_denim.jpg"
   },
   {
     "id": "7zz5vh72b",
@@ -393,7 +393,7 @@
     "type": "Denim Jean",
     "price": 5.1,
     "description": "",
-    "photo": ""
+    "photo": "/images/products/tela_diesel_black_black_denim.jpg"
   },
   {
     "id": "64vden2kc",
@@ -402,7 +402,7 @@
     "type": "Denim Jean",
     "price": 4.5,
     "description": "",
-    "photo": ""
+    "photo": "/images/products/tela_hollywood_sailor_denim.jpg"
   },
   {
     "id": "r9vash6oc",
@@ -411,7 +411,7 @@
     "type": "Denim Jean",
     "price": 2.95,
     "description": "",
-    "photo": ""
+    "photo": "/images/products/tela_jupiter_denim.jpg"
   },
   {
     "id": "j54me8cug",
@@ -420,7 +420,7 @@
     "type": "Agujas",
     "price": 2,
     "description": "Usualmente compradas para puntadas delicadas a mano.",
-    "photo": ""
+    "photo": "/images/products/agujas_delgadas.jpg"
   },
   {
     "id": "tr4n7xmqk",
@@ -429,7 +429,7 @@
     "type": "Agujas",
     "price": 4,
     "description": "Para coser telas gruesas a mano.",
-    "photo": ""
+    "photo": "/images/products/agujas_gruesas.jpg"
   },
   {
     "id": "78pn67p2n",
@@ -438,7 +438,7 @@
     "type": "Alfileres",
     "price": 2.5,
     "description": "Usados comunmente para unir las piezas de la costura.",
-    "photo": ""
+    "photo": "/images/products/alfileres.jpg"
   },
   {
     "id": "9uaht1s25",
@@ -447,7 +447,7 @@
     "type": "Hilo",
     "price": 5.3,
     "description": "Hasta 2500 yardas de hilo, de diferentes dimiensiones y tamaños.",
-    "photo": ""
+    "photo": "/images/products/hilo para coser maquina.png"
   },
   {
     "id": "gptvifpfi",
@@ -456,7 +456,7 @@
     "type": "Hilo",
     "price": 0.4,
     "description": "Comprado por accesibilidad o para costuras menores.",
-    "photo": ""
+    "photo": "/images/products/hilo de coser pequeño maquina.png"
   },
   {
     "id": "g5xzw9c6k",
@@ -465,7 +465,7 @@
     "type": "Hilo",
     "price": 3,
     "description": "Muy utilizado en prendas tejidas.",
-    "photo": ""
+    "photo": "/images/products/hilo para tejer.png"
   },
   {
     "id": "ktpmdy3ok",
@@ -474,6 +474,6 @@
     "type": "Cierre",
     "price": 1.65,
     "description": "Se lleva principalmente para terminar pantalones, suéteres o diversas costuras.",
-    "photo": ""
+    "photo": "/images/products/cierres.png"
   }
 ]

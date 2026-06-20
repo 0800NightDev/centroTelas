@@ -19,7 +19,7 @@ export default async function ProductDetailPage({ params }: { params: Promise<{ 
   }
 
   const isTela = ["Seda", "Encaje", "Camisera", "Algodón", "Jean", "Denim Jean"].includes(product.type);
-  const imageUrl = `https://images.unsplash.com/photo-${isTela ? '1620799140408-edc6dcb6d633' : '1590736969955-71cc94801759'}?q=80&w=1200&auto=format&fit=crop`;
+  const imageUrl = product.photo || `https://images.unsplash.com/photo-${isTela ? '1620799140408-edc6dcb6d633' : '1590736969955-71cc94801759'}?q=80&w=1200&auto=format&fit=crop`;
 
   // Descripciones inmersivas automáticas basadas en la categoría
   const immersiveDescription = isTela ? (
