@@ -1,4 +1,5 @@
 import { LiquidGlass } from "@/components/LiquidGlass";
+import { HeroCarousel } from "@/components/HeroCarousel";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 
@@ -7,8 +8,7 @@ export default function Home() {
     <div className="flex flex-col gap-24 pb-24">
       {/* Hero Section */}
       <section className="relative h-[80vh] w-full overflow-hidden flex items-center justify-center bg-white animate-fade-in-up">
-        <div className="absolute inset-0 z-0 bg-gradient-to-br from-white via-primary/40 to-secondary/40 animate-gradient-xy"></div>
-        <div className="absolute inset-0 z-0 bg-[radial-gradient(ellipse_at_top_right,_var(--tw-gradient-stops))] from-primary/30 via-white/50 to-secondary/30 animate-gradient-xy" style={{ animationDirection: "reverse", animationDuration: "20s" }}></div>
+        <HeroCarousel />
         
         <div className="z-10 container mx-auto px-4 relative flex items-center justify-center">
           <LiquidGlass 
@@ -44,7 +44,7 @@ export default function Home() {
           
           <div className="relative h-96 group rounded-3xl overflow-hidden cursor-pointer">
             <img 
-              src="https://images.unsplash.com/photo-1620799140408-edc6dcb6d633?q=80&w=800&auto=format&fit=crop" 
+              src="/images/wall-header/slide-2.png" 
               alt="Fabrics" 
               className="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
             />
@@ -63,7 +63,7 @@ export default function Home() {
 
           <div className="relative h-96 group rounded-3xl overflow-hidden cursor-pointer">
             <img 
-              src="https://images.unsplash.com/photo-1544441893-675973e31985?q=80&w=800&auto=format&fit=crop" 
+              src="/images/wall-header/slide-3.png" 
               alt="Haberdashery" 
               className="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
             />
@@ -90,7 +90,7 @@ export default function Home() {
             <h2 className="text-3xl font-bold text-white mb-2">Aprende y Crea</h2>
             <p className="text-gray-400 max-w-xl">Descubre nuestros cursos y talleres diseñados para impulsar tu creatividad, desde nivel principiante hasta experto.</p>
           </div>
-          <Link href="/courses" className="text-secondary hover:text-white transition-colors font-medium inline-flex items-center gap-1 mt-4 md:mt-0">
+          <Link href="/cursos" className="text-secondary hover:text-white transition-colors font-medium inline-flex items-center gap-1 mt-4 md:mt-0">
             Ver todos los cursos <ArrowRight className="w-5 h-5" />
           </Link>
         </div>

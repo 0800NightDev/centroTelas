@@ -40,7 +40,7 @@ export function CartDrawer() {
                 <div key={item.id} className="flex gap-4">
                   <div className="w-20 h-20 bg-gray-100 dark:bg-white/5 rounded-xl flex-shrink-0 overflow-hidden">
                     <img 
-                      src={`https://images.unsplash.com/photo-${item.id.length % 2 === 0 ? '1620799140408-edc6dcb6d633' : '1544441893-675973e31985'}?q=80&w=200&auto=format&fit=crop`} 
+                      src={item.photo} 
                       alt={item.name} 
                       className="w-full h-full object-cover"
                     />
